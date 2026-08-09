@@ -19,7 +19,7 @@ Currently expanding my knowledge base through comprehensive courses on **Udemy**
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![WordPress](https://img.shields.io/badge/WordPress-%23117B85.svg?style=for-the-badge&logo=WordPress&logoColor=white)
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-
+![WinSCP](https://img.shields.io/badge/WinSCP-%23005B9C.svg?style=for-the-badge&logoColor=white)
 ---
 
 ### 🌐 Catch Me Elsewhere
