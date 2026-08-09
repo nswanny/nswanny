@@ -1,4 +1,13 @@
 ## Hi there 👋
+Wordpress and Python dev
+
+# Working On
+- AWS Certification
+- Misc fun Python projects to improve skill
+
+# Learning
+I'm currently using Udemy, boot.dev, and many other online resources to help me maintain and improve my coding expertise!
+#
 When I'm not on GitHub I'm usually on:  
 https://www.codewars.com/users/FourH3ad  
 https://www.boot.dev/u/fourh3ad  
