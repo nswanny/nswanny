@@ -1,5 +1,5 @@
 ## Hi there 👋
-When I'm not working on GitHub I'm usually on:  
+When I'm not on GitHub I'm usually on:  
 https://www.codewars.com/users/FourH3ad  
 https://www.boot.dev/u/fourh3ad  
 https://www.udemy.com/user/nathaniel-swanson-2/  
