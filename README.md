@@ -8,7 +8,7 @@ I'm passionate about continuous learning and building projects to sharpen my cod
 
 ### 🚀 What I'm Working On
 * ☁️ **AWS Certification:** Actively studying and preparing to expand my cloud infrastructure knowledge.
-* 🐍 **Python Projects:** Building miscellaneous, fun scripts to refine my technical skills, including backend automation and logic structuring. 
+* 🐍 **Python Projects:** Building miscellaneous, fun scripts and projects to refine my technical skills, including backend automation and logic structuring. 
 
 ### 🌱 Continuous Learning
 Currently expanding my knowledge base through comprehensive courses on **Udemy**, backend fundamentals on **Boot.dev**, and tackling algorithms on **Codewars**. 
