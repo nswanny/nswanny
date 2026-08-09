@@ -1,7 +1,14 @@
 ## Hi there 👋
+When I'm not working on GitHub I'm usually on:
+https://www.codewars.com/users/FourH3ad
+https://www.boot.dev/u/fourh3ad
+or
+https://www.udemy.com/user/nathaniel-swanson-2/
 <p align="left">
   <img src="https://api.boot.dev/v1/users/public/a71a642a-d6b1-4eee-b2d8-1619c4027062/thumbnail" >
 </p>
+
+
 <!--
 **nswanny/nswanny** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
