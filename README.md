@@ -30,9 +30,3 @@ Currently expanding my knowledge base through comprehensive courses on **Udemy**
 [![Udemy](https://img.shields.io/badge/Udemy-A435F0?style=for-the-badge&logo=Udemy&logoColor=white)](https://www.udemy.com/user/nathaniel-swanson-2/)
 
 <br>
-
-<div align="center">
-  <a href="https://www.boot.dev/u/fourh3ad">
-    <img src="https://api.boot.dev/v1/users/public/a71a642a-d6b1-4eee-b2d8-1619c4027062/thumbnail" alt="Boot.dev Profile" width="350" />
-  </a>
-</div>
